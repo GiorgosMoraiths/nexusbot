@@ -1,0 +1,10 @@
+.env
+flask_sessions/
+__pycache__/
+*.pyc
+*.pyo
+*.wav
+*.egg-info/
+dist/
+build/
+.DS_Store

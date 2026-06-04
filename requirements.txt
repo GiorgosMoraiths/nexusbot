@@ -1,0 +1,7 @@
+openai>=1.0.0
+flask>=3.0.0
+flask-caching>=2.3.0
+flask-session>=0.8.0
+azure-cognitiveservices-speech>=1.40.0
+pydub>=0.25.1
+python-dotenv>=1.0.1
